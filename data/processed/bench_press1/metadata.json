@@ -1,0 +1,227 @@
+{
+  "ref_video": "bench_press-1.mp4",
+  "num_samples": 14,
+  "samples": [
+    {
+      "video_name": "bench_press-10.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        64,
+        32
+      ],
+      "alignment_vector_shape": [
+        64
+      ],
+      "sample_dir": "bench_press1/bench_press-10"
+    },
+    {
+      "video_name": "bench_press-11.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        61,
+        32
+      ],
+      "alignment_vector_shape": [
+        61
+      ],
+      "sample_dir": "bench_press1/bench_press-11"
+    },
+    {
+      "video_name": "bench_press-12.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        57,
+        32
+      ],
+      "alignment_vector_shape": [
+        57
+      ],
+      "sample_dir": "bench_press1/bench_press-12"
+    },
+    {
+      "video_name": "bench_press-13.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        63,
+        32
+      ],
+      "alignment_vector_shape": [
+        63
+      ],
+      "sample_dir": "bench_press1/bench_press-13"
+    },
+    {
+      "video_name": "bench_press-14.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        59,
+        32
+      ],
+      "alignment_vector_shape": [
+        59
+      ],
+      "sample_dir": "bench_press1/bench_press-14"
+    },
+    {
+      "video_name": "bench_press-15.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        75,
+        32
+      ],
+      "alignment_vector_shape": [
+        75
+      ],
+      "sample_dir": "bench_press1/bench_press-15"
+    },
+    {
+      "video_name": "bench_press-2.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        71,
+        32
+      ],
+      "alignment_vector_shape": [
+        71
+      ],
+      "sample_dir": "bench_press1/bench_press-2"
+    },
+    {
+      "video_name": "bench_press-3.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        68,
+        32
+      ],
+      "alignment_vector_shape": [
+        68
+      ],
+      "sample_dir": "bench_press1/bench_press-3"
+    },
+    {
+      "video_name": "bench_press-4.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        63,
+        32
+      ],
+      "alignment_vector_shape": [
+        63
+      ],
+      "sample_dir": "bench_press1/bench_press-4"
+    },
+    {
+      "video_name": "bench_press-5.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        65,
+        32
+      ],
+      "alignment_vector_shape": [
+        65
+      ],
+      "sample_dir": "bench_press1/bench_press-5"
+    },
+    {
+      "video_name": "bench_press-6.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        59,
+        32
+      ],
+      "alignment_vector_shape": [
+        59
+      ],
+      "sample_dir": "bench_press1/bench_press-6"
+    },
+    {
+      "video_name": "bench_press-7.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        70,
+        32
+      ],
+      "alignment_vector_shape": [
+        70
+      ],
+      "sample_dir": "bench_press1/bench_press-7"
+    },
+    {
+      "video_name": "bench_press-8.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        70,
+        32
+      ],
+      "alignment_vector_shape": [
+        70
+      ],
+      "sample_dir": "bench_press1/bench_press-8"
+    },
+    {
+      "video_name": "bench_press-9.mp4",
+      "ref_features_shape": [
+        63,
+        32
+      ],
+      "actual_features_shape": [
+        56,
+        32
+      ],
+      "alignment_vector_shape": [
+        56
+      ],
+      "sample_dir": "bench_press1/bench_press-9"
+    }
+  ],
+  "ref_features_shape": [
+    63,
+    32
+  ],
+  "ref_skeletons_shape": [
+    63,
+    22,
+    3
+  ],
+  "subset": "bench_press1",
+  "rel_ref_features": "bench_press1/ref_features.npy"
+}

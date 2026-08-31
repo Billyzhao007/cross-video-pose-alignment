@@ -1,0 +1,30 @@
+{
+  "completed": {
+    "bench_press1": [
+      "bench_press-10",
+      "bench_press-11",
+      "bench_press-12",
+      "bench_press-13",
+      "bench_press-14",
+      "bench_press-15",
+      "bench_press-2",
+      "bench_press-3",
+      "bench_press-4",
+      "bench_press-5",
+      "bench_press-6",
+      "bench_press-7",
+      "bench_press-8",
+      "bench_press-9"
+    ],
+    "bench_press2": [
+      "bench_press-10",
+      "bench_press-11",
+      "bench_press-12",
+      "bench_press-13",
+      "bench_press-14",
+      "bench_press-15"
+    ]
+  },
+  "subset_meta": {},
+  "updated_at": "2026-08-31T15:02:34.825333+00:00"
+}

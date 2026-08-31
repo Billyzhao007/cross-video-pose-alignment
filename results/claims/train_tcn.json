@@ -1,0 +1,11 @@
+{
+  "claim_id": "train.tcn",
+  "claim": "tcn 最佳 val MSE=0.007095",
+  "command": "uv run python scripts/train_alignment.py --model tcn",
+  "result_path": "models/alignment_tcn_synth/training_history.json",
+  "best_val_mse": 0.007094620727002621,
+  "device": "mps",
+  "n_train": 10,
+  "n_val": 2,
+  "generated_at": "2026-08-31T14:57:56.341966+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "claim_id": "train.lstm",
+  "claim": "lstm 最佳 val MSE=0.032931",
+  "command": "uv run python scripts/train_alignment.py --model lstm",
+  "result_path": "models/alignment_lstm_synth/training_history.json",
+  "best_val_mse": 0.03293052688241005,
+  "device": "mps",
+  "n_train": 10,
+  "n_val": 2,
+  "generated_at": "2026-08-31T14:57:29.891128+00:00"
+}

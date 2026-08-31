@@ -1,0 +1,8 @@
+{
+  "claim_id": "smoke.cvpa.ready",
+  "claim": "cross-video-pose-alignment 工程基线 smoke 可落盘。",
+  "command": "uv run python scripts/smoke_repro.py",
+  "result_path": "results/claims/smoke_template.json",
+  "ok": true,
+  "generated_at": "2026-08-31T14:49:39.254579+00:00"
+}

@@ -1,0 +1,108 @@
+{
+  "claim_id": "eval.loso",
+  "claim": "leave-one-subset-out 对齐评测（帧 MAE / 单调性违反率 / DTW）",
+  "command": "uv run python scripts/evaluate_loso.py",
+  "result_path": "results/claims/loso.json",
+  "device": "mps",
+  "aggregate": {
+    "lstm": {
+      "mean_frame_mae": 19.48445118445661,
+      "mean_monotonicity_violation_rate": 0.22542310967118573,
+      "n_folds": 3
+    },
+    "tcn": {
+      "mean_frame_mae": 10.343207817948938,
+      "mean_monotonicity_violation_rate": 0.3953939720872395,
+      "n_folds": 3
+    },
+    "transformer": {
+      "mean_frame_mae": 8.694064257442143,
+      "mean_monotonicity_violation_rate": 0.3510631962271715,
+      "n_folds": 3
+    }
+  },
+  "folds": [
+    {
+      "holdout_subset": "synth_0",
+      "model": "lstm",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 19.350751543181417,
+      "mean_monotonicity_violation_rate": 0.19857954545454548,
+      "mean_dtw_distance": 173.45174392328482
+    },
+    {
+      "holdout_subset": "synth_0",
+      "model": "tcn",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 11.594782651114066,
+      "mean_monotonicity_violation_rate": 0.338674162846957,
+      "mean_dtw_distance": 173.45174392328482
+    },
+    {
+      "holdout_subset": "synth_0",
+      "model": "transformer",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 9.109343063840386,
+      "mean_monotonicity_violation_rate": 0.33380283931754523,
+      "mean_dtw_distance": 173.45174392328482
+    },
+    {
+      "holdout_subset": "synth_1",
+      "model": "lstm",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 19.85169828555008,
+      "mean_monotonicity_violation_rate": 0.2119974624538628,
+      "mean_dtw_distance": 180.24971760841885
+    },
+    {
+      "holdout_subset": "synth_1",
+      "model": "tcn",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 7.440804395683342,
+      "mean_monotonicity_violation_rate": 0.44590512441135294,
+      "mean_dtw_distance": 180.24971760841885
+    },
+    {
+      "holdout_subset": "synth_1",
+      "model": "transformer",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 9.533788672622682,
+      "mean_monotonicity_violation_rate": 0.3453876718213058,
+      "mean_dtw_distance": 180.24971760841885
+    },
+    {
+      "holdout_subset": "synth_2",
+      "model": "lstm",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 19.250903724638334,
+      "mean_monotonicity_violation_rate": 0.2656923211051489,
+      "mean_dtw_distance": 174.7953232476634
+    },
+    {
+      "holdout_subset": "synth_2",
+      "model": "tcn",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 11.994036407049403,
+      "mean_monotonicity_violation_rate": 0.40160262900340854,
+      "mean_dtw_distance": 174.7953232476634
+    },
+    {
+      "holdout_subset": "synth_2",
+      "model": "transformer",
+      "n_train": 8,
+      "n_val": 4,
+      "mean_frame_mae": 7.439061035863361,
+      "mean_monotonicity_violation_rate": 0.37399907754266365,
+      "mean_dtw_distance": 174.7953232476634
+    }
+  ],
+  "generated_at": "2026-08-31T14:58:04.589446+00:00"
+}

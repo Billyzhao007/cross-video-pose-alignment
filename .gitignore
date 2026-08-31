@@ -1,0 +1,42 @@
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# 系统与 IDE
+.DS_Store
+.idea/
+.vscode/
+
+# 大体积数据与权重
+data/raw/
+data/processed/**/*.npy
+data/processed/**/actual_skeletons.npy
+*.pt
+*.pth
+*.ckpt
+models/*.task
+models/alignment_*/
+
+# 实验运行日志
+results/runs/
+results/prepare.log
+*.log
+
+# 跟踪 claims JSON 与 processed 元数据
+!results/claims/
+!data/processed/**/metadata.json
+!data/processed/global_index.json
+!data/processed/progress.json

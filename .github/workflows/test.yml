@@ -1,0 +1,27 @@
+name: test
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.9.22"
+      - name: Sync deps
+        run: uv sync --group dev
+      - name: Run pytest
+        run: uv run pytest
+        env:
+          # 单元测试使用 mock / 假 key，不调用真实 API
+          LLM_PROVIDER: openai_compat
+          OPENAI_API_KEY: test-not-a-real-key
+          OPENAI_BASE_URL: http://127.0.0.1:9
+          OPENAI_MODEL: test-model

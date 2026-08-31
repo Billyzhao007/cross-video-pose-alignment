@@ -1,0 +1,91 @@
+{
+  "num_samples": 14,
+  "num_subsets": 1,
+  "samples": [
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-10",
+      "rel_sample_dir": "bench_press1/bench_press-10",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-11",
+      "rel_sample_dir": "bench_press1/bench_press-11",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-12",
+      "rel_sample_dir": "bench_press1/bench_press-12",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-13",
+      "rel_sample_dir": "bench_press1/bench_press-13",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-14",
+      "rel_sample_dir": "bench_press1/bench_press-14",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-15",
+      "rel_sample_dir": "bench_press1/bench_press-15",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-2",
+      "rel_sample_dir": "bench_press1/bench_press-2",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-3",
+      "rel_sample_dir": "bench_press1/bench_press-3",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-4",
+      "rel_sample_dir": "bench_press1/bench_press-4",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-5",
+      "rel_sample_dir": "bench_press1/bench_press-5",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-6",
+      "rel_sample_dir": "bench_press1/bench_press-6",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-7",
+      "rel_sample_dir": "bench_press1/bench_press-7",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-8",
+      "rel_sample_dir": "bench_press1/bench_press-8",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    },
+    {
+      "subset": "bench_press1",
+      "sample_id": "bench_press-9",
+      "rel_sample_dir": "bench_press1/bench_press-9",
+      "rel_ref_features": "bench_press1/ref_features.npy"
+    }
+  ],
+  "generated_at": "2026-08-31T14:58:56.542142+00:00"
+}

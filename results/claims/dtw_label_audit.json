@@ -1,0 +1,97 @@
+{
+  "claim_id": "data.dtw_audit",
+  "claim": "DTW 伪标签单调性抽检（无窗口约束的全局欧氏 DTW 可能非单调）",
+  "command": "uv run python scripts/audit_dtw_labels.py",
+  "result_path": "results/claims/dtw_label_audit.json",
+  "n_audited": 12,
+  "n_total": 12,
+  "mean_violation_rate": 0.0,
+  "pct_fully_monotonic": 1.0,
+  "samples": [
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s00",
+      "length": 97,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s01",
+      "length": 78,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s02",
+      "length": 81,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s03",
+      "length": 86,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s00",
+      "length": 98,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s01",
+      "length": 82,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s02",
+      "length": 82,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s03",
+      "length": 97,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s00",
+      "length": 85,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s01",
+      "length": 91,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s02",
+      "length": 84,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s03",
+      "length": 86,
+      "monotonicity_violation_rate": 0.0,
+      "is_monotonic": true
+    }
+  ],
+  "generated_at": "2026-08-31T14:58:05.111987+00:00"
+}
