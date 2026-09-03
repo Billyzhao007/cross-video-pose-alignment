@@ -41,9 +41,7 @@ POSE_CONNECTIONS = [
 ]
 
 
-def extract_skeleton_from_video(
-    video_path: str, model_path: str
-) -> tuple[np.ndarray, np.ndarray]:
+def extract_skeleton_from_video(video_path: str, model_path: str) -> tuple[np.ndarray, np.ndarray]:
     """从视频提取身体骨架。
 
     Returns:

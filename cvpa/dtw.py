@@ -61,7 +61,9 @@ def path_to_alignment_vector(path: list[tuple[int, int]], actual_len: int) -> np
     return alignment
 
 
-def align_features(actual_features: np.ndarray, ref_features: np.ndarray) -> tuple[float, np.ndarray]:
+def align_features(
+    actual_features: np.ndarray, ref_features: np.ndarray
+) -> tuple[float, np.ndarray]:
     """对 actual→ref 做 DTW，返回距离与对齐向量。"""
     distance, path = dtw_distance(actual_features, ref_features)
     alignment = path_to_alignment_vector(path, len(actual_features))

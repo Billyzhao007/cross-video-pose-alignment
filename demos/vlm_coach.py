@@ -60,7 +60,7 @@ def main() -> None:
                     "text": (
                         f"你是健身教练。动作类型：{args.exercise}。"
                         "根据图片中的姿态，用中文给出不超过 5 条简洁纠正建议，"
-                        "输出 JSON：{\"bullets\":[...],\"summary\":\"...\"}"
+                        '输出 JSON：{"bullets":[...],"summary":"..."}'
                     ),
                 },
                 {"type": "image_url", "image_url": {"url": data_url}},

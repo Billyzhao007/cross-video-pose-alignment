@@ -150,7 +150,7 @@ def main() -> None:
         va = eval_epoch(model, val_loader, device)
         history["train"].append(tr)
         history["val"].append(va)
-        print(f"epoch {epoch+1}/{args.epochs} train={tr:.4f} val={va:.4f}")
+        print(f"epoch {epoch + 1}/{args.epochs} train={tr:.4f} val={va:.4f}")
         if va < best:
             best = va
             torch.save(

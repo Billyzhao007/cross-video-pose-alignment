@@ -126,7 +126,9 @@ def main() -> None:
         print("\n最近错误 (最多 3 条):")
         for err in errors[-3:]:
             if isinstance(err, dict):
-                print(f"  - [{err.get('subset','?')}] {err.get('video','?')}: {err.get('error','?')[:120]}")
+                print(
+                    f"  - [{err.get('subset', '?')}] {err.get('video', '?')}: {err.get('error', '?')[:120]}"
+                )
             else:
                 print(f"  - {err}")
     else:

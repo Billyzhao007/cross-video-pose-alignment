@@ -89,9 +89,7 @@ def soft_dtw_loss(
     return torch.stack(losses).mean()
 
 
-def masked_mse(
-    pred: torch.Tensor, target: torch.Tensor, lengths: torch.Tensor
-) -> torch.Tensor:
+def masked_mse(pred: torch.Tensor, target: torch.Tensor, lengths: torch.Tensor) -> torch.Tensor:
     """仅对有效长度计算 MSE。"""
     loss = pred.new_zeros(())
     count = 0

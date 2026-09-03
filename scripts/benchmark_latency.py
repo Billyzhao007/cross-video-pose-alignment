@@ -137,9 +137,7 @@ def main() -> None:
         "transformer": TransformerAlignment(FEATURE_DIM),
     }
     for name, model in models.items():
-        results["models"][name] = bench_model(
-            model, actual, ref, device, repeats=args.repeats
-        )
+        results["models"][name] = bench_model(model, actual, ref, device, repeats=args.repeats)
         print(f"{name}: {results['models'][name]['mean_ms']:.2f} ms")
 
     print(f"dtw: {results['dtw']['mean_ms']:.2f} ms")

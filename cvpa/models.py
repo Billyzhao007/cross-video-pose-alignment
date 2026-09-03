@@ -90,9 +90,7 @@ class TCNAlignment(nn.Module):
         for i in range(levels):
             in_ch = input_dim if i == 0 else hidden_dim
             layers.append(
-                TemporalBlock(
-                    in_ch, hidden_dim, kernel_size, dilation=2**i, dropout=dropout
-                )
+                TemporalBlock(in_ch, hidden_dim, kernel_size, dilation=2**i, dropout=dropout)
             )
         self.tcn = nn.Sequential(*layers)
         self.fusion = nn.Sequential(

@@ -41,8 +41,6 @@ SUBSET_VIDEO_GLOBS = {
 }
 
 
-
-
 def count_expected_pairs(data0: Path) -> int:
     total = 0
     for rel in SUBSET_VIDEO_GLOBS.values():
@@ -50,6 +48,7 @@ def count_expected_pairs(data0: Path) -> int:
         if d.exists():
             total += max(0, len(find_videos(d)) - 1)
     return total
+
 
 def find_videos(folder: Path) -> list[Path]:
     return sorted(folder.glob("*.mp4"))
@@ -67,9 +66,9 @@ def load_progress(path: Path) -> dict:
     }
 
 
-
-
-def enrich_progress(progress: dict, *, total_pairs: int | None = None, current_subset: str | None = None) -> None:
+def enrich_progress(
+    progress: dict, *, total_pairs: int | None = None, current_subset: str | None = None
+) -> None:
     if total_pairs is not None:
         progress["total_pairs"] = total_pairs
     if current_subset is not None:
@@ -78,6 +77,7 @@ def enrich_progress(progress: dict, *, total_pairs: int | None = None, current_s
     failed = progress.get("failed", [])
     progress["errors"] = failed[-50:]
     progress["last_updated"] = datetime.now(UTC).isoformat()
+
 
 def save_progress(path: Path, progress: dict) -> None:
     enrich_progress(progress)
@@ -127,7 +127,7 @@ def process_subset(
         np.save(ref_skel_path, ref_skeletons)
         np.save(ref_feat_path, ref_features)
         np.save(ref_ts_path, ref_timestamps)
-        print(f"[{subset}] ref 完成 {ref_features.shape} 用时 {time.perf_counter()-t0:.1f}s")
+        print(f"[{subset}] ref 完成 {ref_features.shape} 用时 {time.perf_counter() - t0:.1f}s")
 
     samples_meta = []
     mono_rates = []

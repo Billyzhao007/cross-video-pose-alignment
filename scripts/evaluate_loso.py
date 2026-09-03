@@ -156,9 +156,7 @@ def main() -> None:
         "result_path": "results/claims/loso.json",
         "device": str(device),
         "aggregate": aggregate,
-        "folds": [
-            {k: v for k, v in fr.items() if k != "per_sample"} for fr in fold_results
-        ],
+        "folds": [{k: v for k, v in fr.items() if k != "per_sample"} for fr in fold_results],
         "generated_at": datetime.now(UTC).isoformat(),
     }
     out = Path(args.out)
