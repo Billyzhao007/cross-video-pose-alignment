@@ -1,0 +1,15 @@
+{
+  "sample_id": "bench_press-41",
+  "video_name": "bench_press-41.mp4",
+  "dtw_distance": 69.25724825210277,
+  "monotonicity_violation_rate": 0.0,
+  "actual_features_shape": [
+    99,
+    32
+  ],
+  "ref_features_shape": [
+    73,
+    32
+  ],
+  "elapsed_sec": 110.27999124999042
+}

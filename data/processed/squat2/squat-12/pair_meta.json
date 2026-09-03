@@ -1,0 +1,15 @@
+{
+  "sample_id": "squat-12",
+  "video_name": "squat-12.mp4",
+  "dtw_distance": 3.0818599008721614,
+  "monotonicity_violation_rate": 0.0,
+  "actual_features_shape": [
+    64,
+    32
+  ],
+  "ref_features_shape": [
+    63,
+    32
+  ],
+  "elapsed_sec": 4.588444958004402
+}

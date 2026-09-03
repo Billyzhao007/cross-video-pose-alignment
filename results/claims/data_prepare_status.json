@@ -1,7 +1,9 @@
 {
   "claim_id": "data.prepare.coverage",
-  "num_samples": 14,
-  "num_subsets": 1,
-  "note": "bench_press1 migrated;其余子集处理中",
-  "generated_at": "2026-08-31T14:58:56.542390+00:00"
+  "claim": "processed 样本数 172，子集数 7",
+  "command": "uv run python scripts/prepare_training_data.py",
+  "result_path": "data/processed/global_index.json",
+  "num_samples": 172,
+  "num_subsets": 7,
+  "generated_at": "2026-09-03T04:02:23.288019+00:00"
 }

@@ -1,0 +1,25 @@
+{
+  "subset": "synth_2",
+  "ref_video": "synth_2_ref.mp4",
+  "num_samples": 4,
+  "samples": [
+    {
+      "sample_id": "synth_2_s00",
+      "video_name": "synth_2_s00.mp4"
+    },
+    {
+      "sample_id": "synth_2_s01",
+      "video_name": "synth_2_s01.mp4"
+    },
+    {
+      "sample_id": "synth_2_s02",
+      "video_name": "synth_2_s02.mp4"
+    },
+    {
+      "sample_id": "synth_2_s03",
+      "video_name": "synth_2_s03.mp4"
+    }
+  ],
+  "rel_ref_features": "synth_2/ref_features.npy",
+  "synthetic": true
+}

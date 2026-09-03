@@ -1,0 +1,165 @@
+{
+  "subset": "squat3",
+  "ref_video": "squat3-1.mp4",
+  "num_videos": 16,
+  "num_samples": 15,
+  "completed_samples": 15,
+  "ref_features_shape": [
+    77,
+    32
+  ],
+  "mean_monotonicity_violation_rate": 0.0,
+  "samples": [
+    {
+      "sample_id": "squat3-10",
+      "video_name": "squat3-10.mp4",
+      "dtw_distance": 4.697171939798254,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        62,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-11",
+      "video_name": "squat3-11.mp4",
+      "dtw_distance": 4.793112375709459,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-12",
+      "video_name": "squat3-12.mp4",
+      "dtw_distance": 4.351842337245913,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        58,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-13",
+      "video_name": "squat3-13.mp4",
+      "dtw_distance": 4.643114890573394,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        61,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-14",
+      "video_name": "squat3-14.mp4",
+      "dtw_distance": 4.967558173177096,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        68,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-15",
+      "video_name": "squat3-15.mp4",
+      "dtw_distance": 4.525160406343785,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        67,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-16",
+      "video_name": "squat3-16.mp4",
+      "dtw_distance": 5.114490476589429,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        58,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-2",
+      "video_name": "squat3-2.mp4",
+      "dtw_distance": 2.9347545781892705,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-3",
+      "video_name": "squat3-3.mp4",
+      "dtw_distance": 4.453564951335976,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        72,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-4",
+      "video_name": "squat3-4.mp4",
+      "dtw_distance": 5.3660138551347885,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-5",
+      "video_name": "squat3-5.mp4",
+      "dtw_distance": 4.86829889973466,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        73,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-6",
+      "video_name": "squat3-6.mp4",
+      "dtw_distance": 4.580453774563317,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-7",
+      "video_name": "squat3-7.mp4",
+      "dtw_distance": 5.393758560758251,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        74,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-8",
+      "video_name": "squat3-8.mp4",
+      "dtw_distance": 4.647984960927731,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat3-9",
+      "video_name": "squat3-9.mp4",
+      "dtw_distance": 4.3382843159520785,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        64,
+        32
+      ]
+    }
+  ],
+  "rel_ref_features": "squat3/ref_features.npy"
+}

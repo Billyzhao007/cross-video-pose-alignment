@@ -41,6 +41,16 @@ SUBSET_VIDEO_GLOBS = {
 }
 
 
+
+
+def count_expected_pairs(data0: Path) -> int:
+    total = 0
+    for rel in SUBSET_VIDEO_GLOBS.values():
+        d = data0 / rel
+        if d.exists():
+            total += max(0, len(find_videos(d)) - 1)
+    return total
+
 def find_videos(folder: Path) -> list[Path]:
     return sorted(folder.glob("*.mp4"))
 
@@ -57,8 +67,21 @@ def load_progress(path: Path) -> dict:
     }
 
 
+
+
+def enrich_progress(progress: dict, *, total_pairs: int | None = None, current_subset: str | None = None) -> None:
+    if total_pairs is not None:
+        progress["total_pairs"] = total_pairs
+    if current_subset is not None:
+        progress["current_subset"] = current_subset
+    progress["completed_pairs"] = sum(len(v) for v in progress.get("completed", {}).values())
+    failed = progress.get("failed", [])
+    progress["errors"] = failed[-50:]
+    progress["last_updated"] = datetime.now(UTC).isoformat()
+
 def save_progress(path: Path, progress: dict) -> None:
-    progress["updated_at"] = datetime.now(UTC).isoformat()
+    enrich_progress(progress)
+    progress["updated_at"] = progress.get("last_updated") or datetime.now(UTC).isoformat()
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     with open(tmp, "w", encoding="utf-8") as f:
@@ -269,6 +292,9 @@ def main() -> None:
 
     progress_path = out_dir / "progress.json"
     progress = load_progress(progress_path)
+    total_pairs = count_expected_pairs(data0)
+    enrich_progress(progress, total_pairs=total_pairs)
+    save_progress(progress_path, progress)
 
     subsets = [s.strip() for s in args.subsets.split(",") if s.strip()]
     for subset in subsets:
@@ -301,6 +327,8 @@ def main() -> None:
                 print(f"[{subset}] 使用嵌套目录 {video_dir}")
 
         print(f"\n===== 处理子集 {subset} @ {video_dir} =====")
+        enrich_progress(progress, total_pairs=total_pairs, current_subset=subset)
+        save_progress(progress_path, progress)
         process_subset(
             subset=subset,
             video_dir=video_dir,

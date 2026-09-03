@@ -1,0 +1,455 @@
+{
+  "subset": "shoulder_press",
+  "ref_video": "shoulder_press-1.mp4",
+  "num_videos": 45,
+  "num_samples": 44,
+  "completed_samples": 44,
+  "ref_features_shape": [
+    29,
+    32
+  ],
+  "mean_monotonicity_violation_rate": 0.0,
+  "samples": [
+    {
+      "sample_id": "shoulder_press-10",
+      "video_name": "shoulder_press-10.mp4",
+      "dtw_distance": 7.232500662437151,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        52,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-11",
+      "video_name": "shoulder_press-11.mp4",
+      "dtw_distance": 7.392790843400479,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-12",
+      "video_name": "shoulder_press-12.mp4",
+      "dtw_distance": 6.540950694306597,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        50,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-13",
+      "video_name": "shoulder_press-13.mp4",
+      "dtw_distance": 7.420780425413026,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-14",
+      "video_name": "shoulder_press-14.mp4",
+      "dtw_distance": 6.9591644305250835,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        51,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-15",
+      "video_name": "shoulder_press-15.mp4",
+      "dtw_distance": 7.892258944152625,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-16",
+      "video_name": "shoulder_press-16.mp4",
+      "dtw_distance": 21.340254264206806,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        48,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-17",
+      "video_name": "shoulder_press-17.mp4",
+      "dtw_distance": 25.26936816059362,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-18",
+      "video_name": "shoulder_press-18.mp4",
+      "dtw_distance": 25.29676790677143,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-19",
+      "video_name": "shoulder_press-19.mp4",
+      "dtw_distance": 26.25607337905349,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        58,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-2",
+      "video_name": "shoulder_press-2.mp4",
+      "dtw_distance": 5.918228825828799,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        39,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-20",
+      "video_name": "shoulder_press-20.mp4",
+      "dtw_distance": 27.833086140592265,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        61,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-21",
+      "video_name": "shoulder_press-21.mp4",
+      "dtw_distance": 26.02488594817481,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-22",
+      "video_name": "shoulder_press-22.mp4",
+      "dtw_distance": 26.01234954862364,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-23",
+      "video_name": "shoulder_press-23.mp4",
+      "dtw_distance": 25.721383362259672,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        56,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-24",
+      "video_name": "shoulder_press-24.mp4",
+      "dtw_distance": 24.686964872076427,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-25",
+      "video_name": "shoulder_press-25.mp4",
+      "dtw_distance": 25.378071846361138,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        55,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-26",
+      "video_name": "shoulder_press-26.mp4",
+      "dtw_distance": 25.00782410432063,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        53,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-27",
+      "video_name": "shoulder_press-27.mp4",
+      "dtw_distance": 28.121069610067284,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        59,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-28",
+      "video_name": "shoulder_press-28.mp4",
+      "dtw_distance": 23.582660213047802,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        50,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-29",
+      "video_name": "shoulder_press-29.mp4",
+      "dtw_distance": 28.27367522427335,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        59,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-3",
+      "video_name": "shoulder_press-3.mp4",
+      "dtw_distance": 6.537247526811946,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        46,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-30",
+      "video_name": "shoulder_press-30.mp4",
+      "dtw_distance": 25.600155539889656,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-31",
+      "video_name": "shoulder_press-31.mp4",
+      "dtw_distance": 44.48118037908409,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        51,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-32",
+      "video_name": "shoulder_press-32.mp4",
+      "dtw_distance": 50.7900787767389,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-33",
+      "video_name": "shoulder_press-33.mp4",
+      "dtw_distance": 49.450108235799135,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        55,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-34",
+      "video_name": "shoulder_press-34.mp4",
+      "dtw_distance": 51.147114556831276,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-35",
+      "video_name": "shoulder_press-35.mp4",
+      "dtw_distance": 45.11533088105061,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        50,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-36",
+      "video_name": "shoulder_press-36.mp4",
+      "dtw_distance": 53.33747455588056,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        59,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-37",
+      "video_name": "shoulder_press-37.mp4",
+      "dtw_distance": 53.62921928383257,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        59,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-38",
+      "video_name": "shoulder_press-38.mp4",
+      "dtw_distance": 54.3464802254733,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-39",
+      "video_name": "shoulder_press-39.mp4",
+      "dtw_distance": 51.27362095991484,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        56,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-4",
+      "video_name": "shoulder_press-4.mp4",
+      "dtw_distance": 5.391657924912588,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        42,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-40",
+      "video_name": "shoulder_press-40.mp4",
+      "dtw_distance": 50.02147271724577,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-41",
+      "video_name": "shoulder_press-41.mp4",
+      "dtw_distance": 53.08474484737206,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-42",
+      "video_name": "shoulder_press-42.mp4",
+      "dtw_distance": 53.62512749809852,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        58,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-43",
+      "video_name": "shoulder_press-43.mp4",
+      "dtw_distance": 53.14245234911782,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-44",
+      "video_name": "shoulder_press-44.mp4",
+      "dtw_distance": 53.5390077855871,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-45",
+      "video_name": "shoulder_press-45.mp4",
+      "dtw_distance": 53.54629400400673,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-5",
+      "video_name": "shoulder_press-5.mp4",
+      "dtw_distance": 6.5666789312826985,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        48,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-6",
+      "video_name": "shoulder_press-6.mp4",
+      "dtw_distance": 6.3943971514658475,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        47,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-7",
+      "video_name": "shoulder_press-7.mp4",
+      "dtw_distance": 7.351756974131011,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        53,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-8",
+      "video_name": "shoulder_press-8.mp4",
+      "dtw_distance": 5.528222356954965,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        45,
+        32
+      ]
+    },
+    {
+      "sample_id": "shoulder_press-9",
+      "video_name": "shoulder_press-9.mp4",
+      "dtw_distance": 7.679580730824387,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        53,
+        32
+      ]
+    }
+  ],
+  "rel_ref_features": "shoulder_press/ref_features.npy"
+}

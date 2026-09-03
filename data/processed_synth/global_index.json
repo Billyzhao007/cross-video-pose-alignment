@@ -1,0 +1,80 @@
+{
+  "num_samples": 12,
+  "num_subsets": 3,
+  "samples": [
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s00",
+      "rel_sample_dir": "synth_0/synth_0_s00",
+      "rel_ref_features": "synth_0/ref_features.npy"
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s01",
+      "rel_sample_dir": "synth_0/synth_0_s01",
+      "rel_ref_features": "synth_0/ref_features.npy"
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s02",
+      "rel_sample_dir": "synth_0/synth_0_s02",
+      "rel_ref_features": "synth_0/ref_features.npy"
+    },
+    {
+      "subset": "synth_0",
+      "sample_id": "synth_0_s03",
+      "rel_sample_dir": "synth_0/synth_0_s03",
+      "rel_ref_features": "synth_0/ref_features.npy"
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s00",
+      "rel_sample_dir": "synth_1/synth_1_s00",
+      "rel_ref_features": "synth_1/ref_features.npy"
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s01",
+      "rel_sample_dir": "synth_1/synth_1_s01",
+      "rel_ref_features": "synth_1/ref_features.npy"
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s02",
+      "rel_sample_dir": "synth_1/synth_1_s02",
+      "rel_ref_features": "synth_1/ref_features.npy"
+    },
+    {
+      "subset": "synth_1",
+      "sample_id": "synth_1_s03",
+      "rel_sample_dir": "synth_1/synth_1_s03",
+      "rel_ref_features": "synth_1/ref_features.npy"
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s00",
+      "rel_sample_dir": "synth_2/synth_2_s00",
+      "rel_ref_features": "synth_2/ref_features.npy"
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s01",
+      "rel_sample_dir": "synth_2/synth_2_s01",
+      "rel_ref_features": "synth_2/ref_features.npy"
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s02",
+      "rel_sample_dir": "synth_2/synth_2_s02",
+      "rel_ref_features": "synth_2/ref_features.npy"
+    },
+    {
+      "subset": "synth_2",
+      "sample_id": "synth_2_s03",
+      "rel_sample_dir": "synth_2/synth_2_s03",
+      "rel_ref_features": "synth_2/ref_features.npy"
+    }
+  ],
+  "synthetic": true,
+  "generated_at": "2026-08-31T14:49:39.561378+00:00"
+}

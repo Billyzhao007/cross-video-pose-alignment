@@ -1,0 +1,165 @@
+{
+  "subset": "squat1",
+  "ref_video": "12月22日-1.mp4",
+  "num_videos": 16,
+  "num_samples": 15,
+  "completed_samples": 15,
+  "ref_features_shape": [
+    110,
+    32
+  ],
+  "mean_monotonicity_violation_rate": 0.0,
+  "samples": [
+    {
+      "sample_id": "12月22日-10",
+      "video_name": "12月22日-10.mp4",
+      "dtw_distance": 7.416542403012163,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-11",
+      "video_name": "12月22日-11.mp4",
+      "dtw_distance": 7.4950913288337695,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        69,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-12",
+      "video_name": "12月22日-12.mp4",
+      "dtw_distance": 8.779640185348493,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        61,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-13",
+      "video_name": "12月22日-13.mp4",
+      "dtw_distance": 8.218514279708755,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        70,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-14",
+      "video_name": "12月22日-14.mp4",
+      "dtw_distance": 7.770670172339195,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        65,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-15",
+      "video_name": "12月22日-15.mp4",
+      "dtw_distance": 7.81750781531439,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-16",
+      "video_name": "12月22日-16.mp4",
+      "dtw_distance": 9.661407983713694,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        112,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-2",
+      "video_name": "12月22日-2.mp4",
+      "dtw_distance": 5.11395239982708,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        62,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-3",
+      "video_name": "12月22日-3.mp4",
+      "dtw_distance": 5.524369533731103,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        62,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-4",
+      "video_name": "12月22日-4.mp4",
+      "dtw_distance": 5.562127539586135,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-5",
+      "video_name": "12月22日-5.mp4",
+      "dtw_distance": 5.409245946400768,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-6",
+      "video_name": "12月22日-6.mp4",
+      "dtw_distance": 6.494785533587259,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        68,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-7",
+      "video_name": "12月22日-7.mp4",
+      "dtw_distance": 7.175474593356046,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        67,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-8",
+      "video_name": "12月22日-8.mp4",
+      "dtw_distance": 6.454444380671658,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    },
+    {
+      "sample_id": "12月22日-9",
+      "video_name": "12月22日-9.mp4",
+      "dtw_distance": 6.398090479285465,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        64,
+        32
+      ]
+    }
+  ],
+  "rel_ref_features": "squat1/ref_features.npy"
+}

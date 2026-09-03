@@ -10,12 +10,33 @@
 |---|---|---|
 | 缺失帧特征维为 32（非旧 bug 的 20） | `uv run pytest tests/test_features.py -q` | pytest |
 | 设备选择支持 MPS | `uv run pytest tests/test_device.py -q` | pytest |
-| 训练数据覆盖进度（目标 7 子集 / 172 对） | `uv run python scripts/prepare_training_data.py` | [`data/processed/global_index.json`](data/processed/global_index.json)、[`results/claims/data_prepare_status.json`](results/claims/data_prepare_status.json) |
+| 训练数据覆盖进度（7 子集 / 172 对） | `uv run python scripts/report_progress.py` | [`data/processed/global_index.json`](data/processed/global_index.json)、[`results/claims/data_prepare_status.json`](results/claims/data_prepare_status.json) |
 | DTW 伪标签单调性抽检 | `uv run python scripts/audit_dtw_labels.py` | [`results/claims/dtw_label_audit.json`](results/claims/dtw_label_audit.json) |
-| LOSO 对齐评测（帧 MAE / 单调性 / DTW） | `uv run python scripts/evaluate_loso.py` | [`results/claims/loso.json`](results/claims/loso.json) |
-| 延迟真测（perf_counter，非论文旧数字） | `uv run python scripts/benchmark_latency.py` | [`results/claims/latency_benchmark.json`](results/claims/latency_benchmark.json) |
+| LOSO 对齐评测（帧 MAE / 单调性 / DTW） | `uv run python scripts/evaluate_loso.py --epochs 10` | [`results/claims/loso.json`](results/claims/loso.json) |
+| 延迟真测（perf_counter，非论文旧数字） | `uv run python scripts/benchmark_latency.py --skip-mediapipe` | [`results/claims/latency_benchmark.json`](results/claims/latency_benchmark.json) |
 | 动作分类器 94.48% | **不可复现**（队友数据路径 / 无 Fit3D） | [`docs/classifier_unreproducible.md`](docs/classifier_unreproducible.md) |
 | 教练 VLM 反馈 | mockup 已剥离；真调用需 key | [`demos/mockup/`](demos/mockup/)、[`demos/vlm_coach.py`](demos/vlm_coach.py) |
+
+### 已验证结果（落盘于 `results/claims/`）
+
+**数据 prepare**：172/172 对，7 子集（[`data_prepare_status.json`](results/claims/data_prepare_status.json)）。
+
+**LOSO**（device=mps，172 样本，7 folds，10 epochs；[`loso.json`](results/claims/loso.json)）：
+
+| 模型 | mean_frame_mae | mean_monotonicity_violation_rate |
+|---|---:|---:|
+| LSTM | 9.623 | 0.0156 |
+| TCN | 9.347 | 0.0158 |
+| Transformer | **7.077** | **0.0058** |
+
+**延迟**（MPS，`seq_len=120`；[`latency_benchmark.json`](results/claims/latency_benchmark.json)）：
+
+| 方法 | mean_ms |
+|---|---:|
+| LSTM | 9.72 |
+| TCN | 3.91 |
+| Transformer | 7.78 |
+| 经典 DTW | 5.43 |
 
 > 旧论文中的 29.3 ms vs 724.6 ms、分类器 94.48%、硬编码 Qwen 文案**均不作为本仓库 claim**。
 

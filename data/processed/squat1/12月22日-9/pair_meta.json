@@ -1,0 +1,15 @@
+{
+  "sample_id": "12月22日-9",
+  "video_name": "12月22日-9.mp4",
+  "dtw_distance": 6.398090479285465,
+  "monotonicity_violation_rate": 0.0,
+  "actual_features_shape": [
+    64,
+    32
+  ],
+  "ref_features_shape": [
+    110,
+    32
+  ],
+  "elapsed_sec": 4.664306040998781
+}

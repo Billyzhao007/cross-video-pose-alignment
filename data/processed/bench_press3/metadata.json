@@ -1,0 +1,405 @@
+{
+  "subset": "bench_press3",
+  "ref_video": "bench_press-1.mp4",
+  "num_videos": 50,
+  "num_samples": 49,
+  "completed_samples": 49,
+  "ref_features_shape": [
+    73,
+    32
+  ],
+  "mean_monotonicity_violation_rate": 0.0,
+  "samples": [
+    {
+      "sample_id": "bench_press-10",
+      "video_name": "bench_press-10.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-11",
+      "video_name": "bench_press-11.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-12",
+      "video_name": "bench_press-12.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-13",
+      "video_name": "bench_press-13.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-14",
+      "video_name": "bench_press-14.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-15",
+      "video_name": "bench_press-15.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-16",
+      "video_name": "bench_press-16.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-17",
+      "video_name": "bench_press-17.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-18",
+      "video_name": "bench_press-18.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-19",
+      "video_name": "bench_press-19.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-2",
+      "video_name": "bench_press-2.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-20",
+      "video_name": "bench_press-20.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-21",
+      "video_name": "bench_press-21.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-22",
+      "video_name": "bench_press-22.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-23",
+      "video_name": "bench_press-23.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-24",
+      "video_name": "bench_press-24.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-25",
+      "video_name": "bench_press-25.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-26",
+      "video_name": "bench_press-26.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-27",
+      "video_name": "bench_press-27.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-28",
+      "video_name": "bench_press-28.mp4",
+      "skipped": true
+    },
+    {
+      "sample_id": "bench_press-29",
+      "video_name": "bench_press-29.mp4",
+      "dtw_distance": 45.748159235360895,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        80,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-3",
+      "video_name": "bench_press-3.mp4",
+      "dtw_distance": 2.7349708375419857,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        54,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-30",
+      "video_name": "bench_press-30.mp4",
+      "dtw_distance": 42.21314709238291,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        73,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-31",
+      "video_name": "bench_press-31.mp4",
+      "dtw_distance": 42.91024691910385,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        72,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-32",
+      "video_name": "bench_press-32.mp4",
+      "dtw_distance": 45.43487950979365,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        78,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-33",
+      "video_name": "bench_press-33.mp4",
+      "dtw_distance": 45.353287670028266,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        78,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-34",
+      "video_name": "bench_press-34.mp4",
+      "dtw_distance": 41.770833259500876,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-35",
+      "video_name": "bench_press-35.mp4",
+      "dtw_distance": 49.48423348452481,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        93,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-36",
+      "video_name": "bench_press-36.mp4",
+      "dtw_distance": 43.734590401081405,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        82,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-37",
+      "video_name": "bench_press-37.mp4",
+      "dtw_distance": 62.79361982465827,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        121,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-38",
+      "video_name": "bench_press-38.mp4",
+      "dtw_distance": 41.174307728739194,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        108,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-39",
+      "video_name": "bench_press-39.mp4",
+      "dtw_distance": 63.1011897332595,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        78,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-4",
+      "video_name": "bench_press-4.mp4",
+      "dtw_distance": 2.6755883765080006,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-40",
+      "video_name": "bench_press-40.mp4",
+      "dtw_distance": 36.619551152901415,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        96,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-41",
+      "video_name": "bench_press-41.mp4",
+      "dtw_distance": 69.25724825210277,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        99,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-42",
+      "video_name": "bench_press-42.mp4",
+      "dtw_distance": 50.25495651468853,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        69,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-43",
+      "video_name": "bench_press-43.mp4",
+      "dtw_distance": 80.52040555914785,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        116,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-44",
+      "video_name": "bench_press-44.mp4",
+      "dtw_distance": 55.46027260753405,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        80,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-45",
+      "video_name": "bench_press-45.mp4",
+      "dtw_distance": 64.4502385024955,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        93,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-46",
+      "video_name": "bench_press-46.mp4",
+      "dtw_distance": 56.17799516678451,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        46,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-47",
+      "video_name": "bench_press-47.mp4",
+      "dtw_distance": 61.20381938282591,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        79,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-48",
+      "video_name": "bench_press-48.mp4",
+      "dtw_distance": 75.44738238143981,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        90,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-49",
+      "video_name": "bench_press-49.mp4",
+      "dtw_distance": 62.47334102954564,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        81,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-5",
+      "video_name": "bench_press-5.mp4",
+      "dtw_distance": 2.7999147495791203,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        57,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-50",
+      "video_name": "bench_press-50.mp4",
+      "dtw_distance": 129.56008935210434,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        135,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-6",
+      "video_name": "bench_press-6.mp4",
+      "dtw_distance": 2.6715122406173295,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-7",
+      "video_name": "bench_press-7.mp4",
+      "dtw_distance": 2.8272552076793773,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        71,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-8",
+      "video_name": "bench_press-8.mp4",
+      "dtw_distance": 2.5209569541246735,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "bench_press-9",
+      "video_name": "bench_press-9.mp4",
+      "dtw_distance": 2.5112962300772836,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        61,
+        32
+      ]
+    }
+  ],
+  "rel_ref_features": "bench_press3/ref_features.npy"
+}

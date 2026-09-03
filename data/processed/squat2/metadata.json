@@ -1,0 +1,175 @@
+{
+  "subset": "squat2",
+  "ref_video": "squat-1.mp4",
+  "num_videos": 17,
+  "num_samples": 16,
+  "completed_samples": 16,
+  "ref_features_shape": [
+    63,
+    32
+  ],
+  "mean_monotonicity_violation_rate": 0.0,
+  "samples": [
+    {
+      "sample_id": "squat-10",
+      "video_name": "squat-10.mp4",
+      "dtw_distance": 2.6702807070751153,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-11",
+      "video_name": "squat-11.mp4",
+      "dtw_distance": 2.6045394533706205,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        63,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-12",
+      "video_name": "squat-12.mp4",
+      "dtw_distance": 3.0818599008721614,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        64,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-13",
+      "video_name": "squat-13.mp4",
+      "dtw_distance": 3.1916608485480906,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        69,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-14",
+      "video_name": "squat-14.mp4",
+      "dtw_distance": 3.438047337395381,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-15",
+      "video_name": "squat-15.mp4",
+      "dtw_distance": 2.9402889438913347,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        70,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-16",
+      "video_name": "squat-16.mp4",
+      "dtw_distance": 2.6618679156268183,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-17",
+      "video_name": "squat-17.mp4",
+      "dtw_distance": 2.75529750612296,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        64,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-2",
+      "video_name": "squat-2.mp4",
+      "dtw_distance": 1.8472453775669377,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        73,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-3",
+      "video_name": "squat-3.mp4",
+      "dtw_distance": 1.8700398676592425,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-4",
+      "video_name": "squat-4.mp4",
+      "dtw_distance": 2.094133652317334,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        74,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-5",
+      "video_name": "squat-5.mp4",
+      "dtw_distance": 2.236298697865645,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        65,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-6",
+      "video_name": "squat-6.mp4",
+      "dtw_distance": 2.5853129654823928,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        69,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-7",
+      "video_name": "squat-7.mp4",
+      "dtw_distance": 2.6297160283967167,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        66,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-8",
+      "video_name": "squat-8.mp4",
+      "dtw_distance": 2.206525243031178,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        64,
+        32
+      ]
+    },
+    {
+      "sample_id": "squat-9",
+      "video_name": "squat-9.mp4",
+      "dtw_distance": 2.226231170933442,
+      "monotonicity_violation_rate": 0.0,
+      "actual_features_shape": [
+        60,
+        32
+      ]
+    }
+  ],
+  "rel_ref_features": "squat2/ref_features.npy"
+}

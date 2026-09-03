@@ -6,103 +6,211 @@
   "device": "mps",
   "aggregate": {
     "lstm": {
-      "mean_frame_mae": 19.48445118445661,
-      "mean_monotonicity_violation_rate": 0.22542310967118573,
-      "n_folds": 3
+      "mean_frame_mae": 9.622593238927664,
+      "mean_monotonicity_violation_rate": 0.015593225529355102,
+      "n_folds": 7
     },
     "tcn": {
-      "mean_frame_mae": 10.343207817948938,
-      "mean_monotonicity_violation_rate": 0.3953939720872395,
-      "n_folds": 3
+      "mean_frame_mae": 9.346763638291078,
+      "mean_monotonicity_violation_rate": 0.01584327579722131,
+      "n_folds": 7
     },
     "transformer": {
-      "mean_frame_mae": 8.694064257442143,
-      "mean_monotonicity_violation_rate": 0.3510631962271715,
-      "n_folds": 3
+      "mean_frame_mae": 7.0766005879327665,
+      "mean_monotonicity_violation_rate": 0.005767447704346999,
+      "n_folds": 7
     }
   },
   "folds": [
     {
-      "holdout_subset": "synth_0",
+      "holdout_subset": "bench_press1",
       "model": "lstm",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 19.350751543181417,
-      "mean_monotonicity_violation_rate": 0.19857954545454548,
-      "mean_dtw_distance": 173.45174392328482
+      "n_train": 158,
+      "n_val": 14,
+      "mean_frame_mae": 7.655755644045919,
+      "mean_monotonicity_violation_rate": 0.015903898206813948,
+      "mean_dtw_distance": 3.071674111120091
     },
     {
-      "holdout_subset": "synth_0",
+      "holdout_subset": "bench_press1",
       "model": "tcn",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 11.594782651114066,
-      "mean_monotonicity_violation_rate": 0.338674162846957,
-      "mean_dtw_distance": 173.45174392328482
+      "n_train": 158,
+      "n_val": 14,
+      "mean_frame_mae": 6.5616598933480565,
+      "mean_monotonicity_violation_rate": 0.0305405466563774,
+      "mean_dtw_distance": 3.071674111120091
     },
     {
-      "holdout_subset": "synth_0",
+      "holdout_subset": "bench_press1",
       "model": "transformer",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 9.109343063840386,
-      "mean_monotonicity_violation_rate": 0.33380283931754523,
-      "mean_dtw_distance": 173.45174392328482
+      "n_train": 158,
+      "n_val": 14,
+      "mean_frame_mae": 7.1333456461743765,
+      "mean_monotonicity_violation_rate": 0.0020313490462744196,
+      "mean_dtw_distance": 3.071674111120091
     },
     {
-      "holdout_subset": "synth_1",
+      "holdout_subset": "bench_press2",
       "model": "lstm",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 19.85169828555008,
-      "mean_monotonicity_violation_rate": 0.2119974624538628,
-      "mean_dtw_distance": 180.24971760841885
+      "n_train": 153,
+      "n_val": 19,
+      "mean_frame_mae": 10.49010233604317,
+      "mean_monotonicity_violation_rate": 0.01412413468679201,
+      "mean_dtw_distance": 3.429405221267148
     },
     {
-      "holdout_subset": "synth_1",
+      "holdout_subset": "bench_press2",
       "model": "tcn",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 7.440804395683342,
-      "mean_monotonicity_violation_rate": 0.44590512441135294,
-      "mean_dtw_distance": 180.24971760841885
+      "n_train": 153,
+      "n_val": 19,
+      "mean_frame_mae": 7.277327599007911,
+      "mean_monotonicity_violation_rate": 0.0,
+      "mean_dtw_distance": 3.429405221267148
     },
     {
-      "holdout_subset": "synth_1",
+      "holdout_subset": "bench_press2",
       "model": "transformer",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 9.533788672622682,
-      "mean_monotonicity_violation_rate": 0.3453876718213058,
-      "mean_dtw_distance": 180.24971760841885
+      "n_train": 153,
+      "n_val": 19,
+      "mean_frame_mae": 5.708202983930069,
+      "mean_monotonicity_violation_rate": 0.0023103775923324797,
+      "mean_dtw_distance": 3.429405221267148
     },
     {
-      "holdout_subset": "synth_2",
+      "holdout_subset": "bench_press3",
       "model": "lstm",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 19.250903724638334,
-      "mean_monotonicity_violation_rate": 0.2656923211051489,
-      "mean_dtw_distance": 174.7953232476634
+      "n_train": 123,
+      "n_val": 49,
+      "mean_frame_mae": 8.382659137620617,
+      "mean_monotonicity_violation_rate": 0.013657729615493462,
+      "mean_dtw_distance": 35.59176224242793
     },
     {
-      "holdout_subset": "synth_2",
+      "holdout_subset": "bench_press3",
       "model": "tcn",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 11.994036407049403,
-      "mean_monotonicity_violation_rate": 0.40160262900340854,
-      "mean_dtw_distance": 174.7953232476634
+      "n_train": 123,
+      "n_val": 49,
+      "mean_frame_mae": 7.970544631424172,
+      "mean_monotonicity_violation_rate": 0.011775317309227526,
+      "mean_dtw_distance": 35.59176224242793
     },
     {
-      "holdout_subset": "synth_2",
+      "holdout_subset": "bench_press3",
       "model": "transformer",
-      "n_train": 8,
-      "n_val": 4,
-      "mean_frame_mae": 7.439061035863361,
-      "mean_monotonicity_violation_rate": 0.37399907754266365,
-      "mean_dtw_distance": 174.7953232476634
+      "n_train": 123,
+      "n_val": 49,
+      "mean_frame_mae": 6.096026742172685,
+      "mean_monotonicity_violation_rate": 0.025184069387217012,
+      "mean_dtw_distance": 35.59176224242793
+    },
+    {
+      "holdout_subset": "shoulder_press",
+      "model": "lstm",
+      "n_train": 128,
+      "n_val": 44,
+      "mean_frame_mae": 7.742624014857264,
+      "mean_monotonicity_violation_rate": 0.019077327813179366,
+      "mean_dtw_distance": 28.403193525841893
+    },
+    {
+      "holdout_subset": "shoulder_press",
+      "model": "tcn",
+      "n_train": 128,
+      "n_val": 44,
+      "mean_frame_mae": 8.72420966109124,
+      "mean_monotonicity_violation_rate": 0.011988332193669765,
+      "mean_dtw_distance": 28.403193525841893
+    },
+    {
+      "holdout_subset": "shoulder_press",
+      "model": "transformer",
+      "n_train": 128,
+      "n_val": 44,
+      "mean_frame_mae": 3.4457102049336954,
+      "mean_monotonicity_violation_rate": 0.0,
+      "mean_dtw_distance": 28.403193525841893
+    },
+    {
+      "holdout_subset": "squat1",
+      "model": "lstm",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 22.97978968694256,
+      "mean_monotonicity_violation_rate": 0.015385139069470428,
+      "mean_dtw_distance": 7.019457638314398
+    },
+    {
+      "holdout_subset": "squat1",
+      "model": "tcn",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 21.624534665835483,
+      "mean_monotonicity_violation_rate": 0.007207207207207207,
+      "mean_dtw_distance": 7.019457638314398
+    },
+    {
+      "holdout_subset": "squat1",
+      "model": "transformer",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 15.266265145365159,
+      "mean_monotonicity_violation_rate": 0.00891490470383913,
+      "mean_dtw_distance": 7.019457638314398
+    },
+    {
+      "holdout_subset": "squat2",
+      "model": "lstm",
+      "n_train": 156,
+      "n_val": 16,
+      "mean_frame_mae": 5.715536875839116,
+      "mean_monotonicity_violation_rate": 0.015342610223184814,
+      "mean_dtw_distance": 2.564959101009711
+    },
+    {
+      "holdout_subset": "squat2",
+      "model": "tcn",
+      "n_train": 156,
+      "n_val": 16,
+      "mean_frame_mae": 9.46558939687825,
+      "mean_monotonicity_violation_rate": 0.0056210050799725495,
+      "mean_dtw_distance": 2.564959101009711
+    },
+    {
+      "holdout_subset": "squat2",
+      "model": "transformer",
+      "n_train": 156,
+      "n_val": 16,
+      "mean_frame_mae": 2.6188707701169776,
+      "mean_monotonicity_violation_rate": 0.0008561643835616438,
+      "mean_dtw_distance": 2.564959101009711
+    },
+    {
+      "holdout_subset": "squat3",
+      "model": "lstm",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 4.391684977144994,
+      "mean_monotonicity_violation_rate": 0.0156617390905517,
+      "mean_dtw_distance": 4.645037633068894
+    },
+    {
+      "holdout_subset": "squat3",
+      "model": "tcn",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 3.803479620452423,
+      "mean_monotonicity_violation_rate": 0.04377052213409473,
+      "mean_dtw_distance": 4.645037633068894
+    },
+    {
+      "holdout_subset": "squat3",
+      "model": "transformer",
+      "n_train": 157,
+      "n_val": 15,
+      "mean_frame_mae": 9.267782622836398,
+      "mean_monotonicity_violation_rate": 0.001075268817204301,
+      "mean_dtw_distance": 4.645037633068894
     }
   ],
-  "generated_at": "2026-08-31T14:58:04.589446+00:00"
+  "generated_at": "2026-09-03T09:06:57.939405+00:00"
 }

@@ -1,0 +1,15 @@
+{
+  "sample_id": "shoulder_press-42",
+  "video_name": "shoulder_press-42.mp4",
+  "dtw_distance": 53.62512749809852,
+  "monotonicity_violation_rate": 0.0,
+  "actual_features_shape": [
+    58,
+    32
+  ],
+  "ref_features_shape": [
+    29,
+    32
+  ],
+  "elapsed_sec": 6.3739102499966975
+}

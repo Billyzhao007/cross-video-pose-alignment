@@ -33,6 +33,7 @@ models/alignment_*/
 # 实验运行日志
 results/runs/
 results/prepare.log
+results/*.pid
 *.log
 
 # 跟踪 claims JSON 与 processed 元数据
