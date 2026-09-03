@@ -2,7 +2,7 @@
 
 跨视频健身动作骨架**时间对齐**：MediaPipe 特征 → DTW 伪标签 → LSTM / TCN / Transformer（可选 Soft-DTW）对比，leave-one-subset-out 评测。
 
-源自 VideoGYM（重新实现）。旧目录只读迁出，本仓为干净新仓库。
+源自 VideoGYM（重新实现）。**分支与目录布局**见 [docs/REPO_LAYOUT.md](docs/REPO_LAYOUT.md)（GitHub `main` = 本目录，`legacy` = `../VideoGYM-legacy`）。
 
 ## Claims
 
@@ -85,7 +85,7 @@ data/raw/data0        # symlink → 旧仓视频
 data/processed/       # 特征与伪标签（可恢复）
 demos/mockup/         # 硬编码 UI 文案（非主线）
 demos/vlm_coach.py    # 可选真实 GLM-4V
-docs/                 # 不可复现声明等
+docs/                 # REPO_LAYOUT、不可复现声明等
 results/claims/       # claim 落盘
 ```
 
