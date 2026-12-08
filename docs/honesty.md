@@ -1,10 +1,10 @@
-# 诚实性清单（VideoGYM → 本仓）
+# Claims audit: earlier prototype → this repository
 
-| 旧声称 | 处理 |
+| Earlier claim | How it is handled here |
 |---|---|
-| Qwen/教练反馈（`demonstrate/app.py` 硬编码 HTML） | 迁入 `demos/mockup/` 并标注 mockup；主线可选 `demos/vlm_coach.py`（需智谱 key） |
-| 延迟 29.3ms vs 724.6ms | 原仓无 `perf_counter`；以 `scripts/benchmark_latency.py` 重测为准（MPS：LSTM 9.72ms / TCN 3.91ms / Transformer 7.78ms / DTW 5.43ms → [`results/claims/latency_benchmark.json`](../results/claims/latency_benchmark.json)） |
-| 分类器 94.48% | 见 `docs/classifier_unreproducible.md` |
-| 特征 38 维（论文） | 代码实际 32 维；以代码与测试为准 |
-| val MSE 0.00455（14 对 / 3 val） | 样本过少无统计意义；已以全量 172 对 + LOSO 取代 |
-| LOSO 对齐（旧仓仅 14 对 smoke） | 全量 172 对、7 folds、10 epochs（MPS）：LSTM MAE 9.623 / mono 0.0156；TCN 9.347 / 0.0158；Transformer **7.077 / 0.0058**（best）→ [`results/claims/loso.json`](../results/claims/loso.json)；复现：`uv run python scripts/evaluate_loso.py --epochs 10` |
+| VLM coaching feedback (hardcoded HTML in the prototype UI) | Moved to `demos/mockup/` and labelled as a mockup. `demos/vlm_coach.py` makes a real GLM-4V call and needs `ZHIPU_API_KEY`. |
+| 29.3 ms vs. 724.6 ms latency | The prototype has no timing code. Replaced by `scripts/benchmark_latency.py` (MPS: LSTM 9.72 ms, TCN 3.91 ms, Transformer 7.78 ms, DTW 5.43 ms; see [`latency_benchmark.json`](../results/claims/latency_benchmark.json)). |
+| 94.48% action-classifier accuracy | Not reproducible; see [`classifier_unreproducible.md`](classifier_unreproducible.md). |
+| 38-dimensional features | The code uses 32 dimensions (16 joints × xy). Code and tests are authoritative. |
+| Validation MSE 0.00455 (14 pairs, 3 for validation) | Too few samples to mean anything. Replaced by all 172 pairs with LOSO. |
+| Alignment evaluation (14-pair smoke test) | All 172 pairs, 7 folds, 10 epochs (MPS): frame MAE / monotonicity violation rate of LSTM 9.623 / 0.0156, TCN 9.347 / 0.0158, Transformer **7.077 / 0.0058** ([`loso.json`](../results/claims/loso.json); `uv run python scripts/evaluate_loso.py --epochs 10`). |
